@@ -81,6 +81,7 @@ const PageLoader = () => (
 );
 
 import ErrorBoundary from './components/ErrorBoundary';
+import BackendStatusBanner from './components/BackendStatusBanner';
 
 // A simple layout wrapper for authenticated pages
 const AuthLayout = ({ children }) => {
@@ -132,6 +133,7 @@ const CommunityAdminRoute = ({ children }) => {
 function App() {
   return (
     <Router>
+      <BackendStatusBanner />
       <Suspense fallback={<PageLoader />}>
         <Routes>
           {/* Public Routes */}
